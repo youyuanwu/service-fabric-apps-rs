@@ -470,18 +470,18 @@ dependencies = [
 
 [[package]]
 name = "mssf-com"
-version = "0.10.0"
+version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e70fef2abfe1afd0ec50802dbc1da9a0c9cf617cac1a581cbe0011461434c963"
+checksum = "b5d5d8bc60447ed6d5b78b1d773262b4761b64a2276a4ad3eb19d48799728404"
 dependencies = [
  "mssf-pal",
 ]
 
 [[package]]
 name = "mssf-core"
-version = "0.10.0"
+version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "004686b00312ba898d5de40c1e92c214834473abd809faf29296f894a5b35d45"
+checksum = "e9723468f316ecae8e79e4f2d1f15929d081ce6fe3b224f2be8d9117246f822c"
 dependencies = [
  "async-trait",
  "bitflags",
@@ -492,7 +492,6 @@ dependencies = [
  "mssf-com",
  "mssf-pal",
  "tracing",
- "trait-variant",
  "windows",
 ]
 
@@ -512,9 +511,9 @@ dependencies = [
 
 [[package]]
 name = "mssf-pal"
-version = "0.10.0"
+version = "0.10.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6b79bdb2a3e2aa02f21b59880c1408b9c402331b0e30db69d67bbe3f4541347d"
+checksum = "5de5a1b6e6a5100189ef51178002e9f1f9f21eae1bdcc8fdd41c016c6228569a"
 dependencies = [
  "windows-core 0.100.0",
 ]
